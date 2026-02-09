@@ -1,0 +1,5 @@
+{
+  "name": "TeacherMate AI",
+  "description": "중고등학교 선생님들을 위한 올인원 AI 보조 도구입니다. 수업 지도안 작성, 퀴즈 생성, 학생 상담 일지 관리 등을 통해 업무 효율을 높여줍니다.",
+  "requestFramePermissions": []
+}
